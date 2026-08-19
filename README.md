@@ -1,3 +1,5 @@
+
+
 # Perl style guide
 
 A few guidelines for a 'post-modern' Perl coding style.
@@ -460,7 +462,7 @@ has 'b', is => 'ro', isa => 'Any';
 
 around BUILDARGS => sub {
   my ($orig, $class, @p) = @_;
-  scalar @params == 2
+  scalar @p == 2
     ? $class->$orig(a => $p[0], b => $p[1])
     : $class->$orig(@p);
 }
